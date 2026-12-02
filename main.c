@@ -11,14 +11,13 @@ void swap(int *a, int *b)
 
 int main(void)
 {
-    int a;
-    int b;
+    int a, b;
 
-    scanf("%d %d", &a, &b);
+    scanf("%d%d", &a, &b);
 
     swap(&a, &b);
 
-    printf("%d %d\n", a, b);
+    printf("%d %d", a, b);
 
     return 0;
 }
